@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "name": "KisanConnect",
+    "theme": "light",
+    "archetype": "Organic & Earthy",
+    "domain": "Agriculture & Farming",
+    "emotional_tone": "Trustworthy, modern, earthy, optimistic, empowering"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "rules": [
+      "Headlines MUST use tracking-tight.",
+      "Overlines MUST be uppercase + tiny + wide spacing (tracking-[0.2em]).",
+      "Do NOT use Inter."
+    ],
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base font-medium text-[#5C6B68]",
+      "small": "text-sm text-[#5C6B68]"
+    }
+  },
+  "colors": {
+    "primary": "#2D6A4F",
+    "primary_hover": "#1B4332",
+    "secondary": "#E07A5F",
+    "background": "#F9F8F4",
+    "surface": "#FFFFFF",
+    "surface_glass": "rgba(255, 255, 255, 0.7)",
+    "text_primary": "#1B2624",
+    "text_secondary": "#5C6B68",
+    "border": "#E2E8F0",
+    "success": "#40916C",
+    "warning": "#F4A261",
+    "danger": "#E63946"
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "p-1, p-2, p-4, p-6, p-8, p-12, p-16, p-24",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "border_radius": "rounded-2xl",
+    "grid_modes": {
+      "marketing": "Bento grid, asymmetric, wide gaps (gap-8 to gap-12), never fill 100% perfectly.",
+      "dashboard": "Control room grid, dense, tight gaps (gap-4 to gap-6), use h-full on children."
+    }
+  },
+  "motion_and_interaction": {
+    "hover_state": "-translate-y-1 shadow-lg transition-transform duration-300",
+    "button_click": "scale-95 transition-transform",
+    "page_transition": "opacity-0 animate-in fade-in duration-500",
+    "rules": "MUST respect prefers-reduced-motion. Animations should convey information accessibly."
+  },
+  "components_strategy": {
+    "buttons": "Rounded-xl, solid primary color, no outline unless secondary. High contrast text.",
+    "cards": "Flat background, 1px subtle border (#E2E8F0), no default shadow. Hover: slight lift and shadow-lg.",
+    "forms": "Use Shadcn components, customized with earthy colors, Manrope font, and rounded-xl.",
+    "header": "Crystal Glassmorphism (backdrop-blur-xl bg-white/70) with 1px border-white/40.",
+    "footer": "Dark Theme (bg-[#081C15]) for contrast, massive spacing py-24. Large 'Let's Talk' CTA.",
+    "chat_ui": "WhatsApp style. Pale sage background (#F2F4F0). User bubbles: #2D6A4F text white. AI bubbles: #FFFFFF text dark."
+  },
+  "media": {
+    "rules": "Never use placeholder images. Images must not exceed 80vh on mobile. Ensure high contrast when placing text over images.",
+    "image_urls": {
+      "hero_background": {
+        "url": "https://images.pexels.com/photos/31707748/pexels-photo-31707748.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Sunrise over lush terraced fields",
+        "category": "landing_page_hero"
+      },
+      "auth_background": {
+        "url": "https://images.unsplash.com/photo-1683184771847-40a6d5dc4be6?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "large field with dirt road",
+        "category": "authentication_page"
+      },
+      "feature_recommendation": {
+        "url": "https://images.pexels.com/photos/20960018/pexels-photo-20960018.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Hands carefully holding fresh soil",
+        "category": "crop_recommendation_illustration"
+      },
+      "marketplace_placeholder_1": {
+        "url": "https://images.unsplash.com/photo-1631021967261-c57ee4dfa9bb?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "tomatoes in basket",
+        "category": "marketplace_product"
+      },
+      "marketplace_placeholder_2": {
+        "url": "https://images.pexels.com/photos/33083467/pexels-photo-33083467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Vibrant assortment of fresh vegetables",
+        "category": "marketplace_product"
+      },
+      "marketplace_placeholder_3": {
+        "url": "https://images.unsplash.com/photo-1458917524587-d3236cc8c2c8?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "assorted vegetable lot",
+        "category": "marketplace_product"
+      },
+      "testimonial_farmer_1": {
+        "url": "https://images.unsplash.com/photo-1760445412155-41a14ebaf20a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Elderly person in green field",
+        "category": "testimonial_avatar"
+      },
+      "testimonial_farmer_2": {
+        "url": "https://images.unsplash.com/photo-1764861232951-1cb12c9f7527?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Person wearing hat gardening",
+        "category": "testimonial_avatar"
+      },
+      "logo": {
+        "url": "https://images.pexels.com/photos/34058051/pexels-photo-34058051.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Detailed macro shot of a leaf's intricate vein structure",
+        "category": "brand_logo"
+      },
+      "ai_assistant_avatar": {
+        "url": "https://images.unsplash.com/photo-1762278804884-5680cd6725a5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Abstract green and blue light streaks",
+        "category": "chat_interface_bot_avatar"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install yarn add @phosphor-icons/react recharts framer-motion react-fast-marquee",
+    "Use pure HTML + Tailwind for Marketing pages (Landing Page), avoiding Shadcn Card or Section. Use raw div to achieve bento grid.",
+    "Use heavily customized Shadcn components for App/Dashboard/Forms.",
+    "Always apply data-testid to interactive elements (e.g., data-testid='login-submit-button').",
+    "Adhere strictly to the color palette. Never use pure #000000. Apply Terracotta (#E07A5F) for small, sharp accents to avoid muddy looks.",
+    "Ensure the layout is mobile-first."
+  ]
+}
